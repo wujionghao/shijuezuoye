@@ -1,4 +1,4 @@
-# Homework 1 OpenCV 编程练习
+# Homework 1 MOOC作业
 
 本目录包含四个相互独立的 OpenCV C++ 练习，对应作业中的四道题：
 

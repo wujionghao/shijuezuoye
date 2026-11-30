@@ -1,8 +1,8 @@
 @echo off
 setlocal
 
-set "VSDIR=D:\Visual Studio\2"
-set "OPENCV_DIR=D:\opencv\build"
+set "VSDIR=%~dp0..\..\Visual Studio\2022"
+set "OPENCV_DIR=%~dp0..\..\opencv\build"
 
 call "%VSDIR%\VC\Auxiliary\Build\vcvars64.bat" >nul
 if errorlevel 1 exit /b 1

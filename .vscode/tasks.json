@@ -3,11 +3,16 @@
     "tasks": [
         {
             "label": "build (current project)",
-            "type": "shell",
-            "command": "cmd",
+            "type": "process",
+            "command": "powershell.exe",
             "args": [
-                "/c",
-                "build.bat"
+                "-NoProfile",
+                "-ExecutionPolicy",
+                "Bypass",
+                "-File",
+                "${workspaceFolder}\\.vscode\\build-local.ps1",
+                "-ProjectDirectory",
+                "${fileDirname}"
             ],
             "options": {
                 "cwd": "${fileDirname}"
